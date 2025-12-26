@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thiệp Bất Ngờ — Mưa Tên Sống Động</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- confetti canvas (behind everything) -->
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <!-- name rain canvas (between background and card) -->
+  <canvas id="nameRainCanvas" aria-hidden="true"></canvas>
+
+  <main class="stage" role="main">
+    <!-- Welcome overlay -->
+    <section id="welcome" class="welcome" aria-hidden="false">
+      <div class="welcome-card" role="region" aria-label="Lời mời mở quà">
+        <h1 class="welcome-title">Có một điều bất ngờ cho bạn 🎁</h1>
+        <p class="welcome-desc">Ấn nút bên dưới để mở thiệp — chuẩn bị sẵn sàng cho một chút phép màu ✨</p>
+        <button id="openBtn" class="btn-open" aria-label="Mở bất ngờ">Mở bất ngờ</button>
+      </div>
+    </section>
+
+    <!-- Card -->
+    <section id="card" class="card hidden" aria-hidden="true" aria-live="polite">
+      <div class="card-layer card-bg"></div>
+      <div class="card-layer card-glow"></div>
+      <div class="card-inner" id="cardInner" tabindex="0" role="article" aria-label="Thiệp chúc mừng">
+        <h2 id="cardTitle" class="card-title"></h2>
+        <p id="cardMsg" class="card-message"></p>
+        <div class="card-decor">
+          <div class="sparkles" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
